@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spinview-base"
+version = "0.1.0"
+description = "Modular SpinView-like camera application (FLIR Spinnaker / PySpin) with plugins"
+requires-python = ">=3.10"
+dependencies = ["PyQt5>=5.15", "numpy", "tifffile"]
+
+[project.optional-dependencies]
+avi = ["opencv-python-headless"]
+# PySpin is not on PyPI: install the wheel shipped with the Spinnaker SDK.
+
+[project.scripts]
+spinview-base = "spinview_base.app:main"
+
+[tool.setuptools.packages.find]
+include = ["spinview_base*"]

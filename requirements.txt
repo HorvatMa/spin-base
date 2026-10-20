@@ -1,0 +1,6 @@
+PyQt5>=5.15
+numpy
+tifffile
+# optional: AVI recording (use the headless build – the normal one breaks PyQt5)
+# opencv-python-headless
+# PySpin: wheel from the Spinnaker SDK download (see README → Installing Spinnaker)
